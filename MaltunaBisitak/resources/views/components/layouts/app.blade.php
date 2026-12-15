@@ -14,7 +14,7 @@
     <header class="border-b border-slate-200 bg-white shadow-sm">
         <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
             <a href="{{ route('dashboard') }}" class="flex items-center gap-3">
-                <img src="{{ asset('images/miguel-altuna-logoa.svg') }}" alt="Miguel Altuna Lanbide Heziketa" class="h-11 w-auto">
+                <img src="{{ asset('images/miguel-altuna-logoa.svg') }}" alt="{{ __('public.school') }}" class="h-11 w-auto">
                 <span class="hidden border-l border-slate-200 pl-3 text-lg font-semibold text-brand-800 sm:inline">Bisitak</span>
             </a>
 
@@ -74,7 +74,7 @@
 
     <footer class="bg-brand-gradient text-sm text-white/80">
         <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-4">
-            <span>&copy; {{ now()->year }} Miguel Altuna Lanbide Heziketa</span>
+            <span>&copy; {{ now()->year }} {{ __('public.school') }}</span>
             <a href="https://maltuna.eus" class="font-medium text-white hover:underline">maltuna.eus</a>
             <p class="w-full border-t border-white/15 pt-2 text-xs text-white/70">Aplikazio hau WAGeko ikasle eta irakasleen arteko elkarlanean garatu da.</p>
         </div>

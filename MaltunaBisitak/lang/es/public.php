@@ -7,7 +7,7 @@ return [
     'credits' => 'Esta aplicación se ha desarrollado en colaboración entre alumnado y profesorado de DAW.',
 
     'title' => 'Solicitar una visita',
-    'intro' => '¿Quieres conocer Miguel Altuna? Elige el día, cuéntanos quiénes sois y envía la solicitud. Tras revisarla, recibirás la respuesta por email.',
+    'intro' => '¿Quieres conocer CIFP Miguel Altuna LHII? Elige el día, cuéntanos quiénes sois y envía la solicitud. Tras revisarla, recibirás la respuesta por email.',
     'required_hint' => 'Los campos con asterisco (*) son obligatorios.',
 
     'sections' => [
@@ -74,7 +74,7 @@ return [
         'received' => [
             'subject' => 'Hemos recibido tu solicitud de visita',
             'greeting' => '¡Hola, :name!',
-            'intro' => 'Gracias por tu interés en visitar Miguel Altuna. Estos son los datos que hemos recibido:',
+            'intro' => 'Gracias por tu interés en visitar CIFP Miguel Altuna LHII. Estos son los datos que hemos recibido:',
             'next_steps' => 'Después de revisar la solicitud, te enviaremos otro email con la respuesta.',
         ],
         'approved' => [

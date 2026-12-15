@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Enums\Role;
 use App\Http\Requests\StoreBookingRequest;
 use App\Mail\BookingReceived;
 use App\Mail\NewBookingRequest;
@@ -113,7 +112,7 @@ class BookingController extends Controller
 
         $staffRecipients = config('bisitak.notification_email')
             ? [config('bisitak.notification_email')]
-            : User::where('role', Role::Admin)->where('is_active', true)->pluck('email')->all();
+            : User::notifiedOfNewBookings()->pluck('email')->all();
 
         if ($staffRecipients !== []) {
             rescue(fn () => Mail::to($staffRecipients)->locale('eu')->send(new NewBookingRequest($visit)));

@@ -7,12 +7,13 @@ use App\Enums\Role;
 use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
-#[Fillable(['name', 'email', 'password', 'role', 'is_active'])]
+#[Fillable(['name', 'email', 'password', 'role', 'is_active', 'notify_new_bookings'])]
 #[Hidden(['password', 'remember_token'])]
 class User extends Authenticatable
 {
@@ -31,12 +32,25 @@ class User extends Authenticatable
             'password' => 'hashed',
             'role' => Role::class,
             'is_active' => 'boolean',
+            'notify_new_bookings' => 'boolean',
         ];
     }
 
     public function hasRole(Role ...$roles): bool
     {
         return in_array($this->role, $roles, true);
+    }
+
+    /**
+     * Active admins and reception staff who chose to be emailed about new booking requests.
+     *
+     * @param  Builder<User>  $query
+     */
+    public function scopeNotifiedOfNewBookings(Builder $query): void
+    {
+        $query->whereIn('role', [Role::Admin, Role::Harrera])
+            ->where('is_active', true)
+            ->where('notify_new_bookings', true);
     }
 
     /**

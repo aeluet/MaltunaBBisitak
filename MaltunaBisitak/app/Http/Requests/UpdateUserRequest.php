@@ -32,6 +32,7 @@ class UpdateUserRequest extends FormRequest
             'role' => ['required', Rule::enum(Role::class)],
             'password' => ['nullable', 'confirmed', Password::min(10)],
             'is_active' => ['boolean'],
+            'notify_new_bookings' => ['boolean'],
         ];
     }
 

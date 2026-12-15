@@ -19,5 +19,5 @@ Gehitu Google Calendar-era
 </x-mail::button>
 
 Ondo izan,<br>
-{{ config('app.name') }}
+{{ __('public.mail.signature') }}
 </x-mail::message>

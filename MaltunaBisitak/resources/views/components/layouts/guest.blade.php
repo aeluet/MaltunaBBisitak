@@ -12,7 +12,7 @@
 <body class="min-h-screen bg-slate-50 font-sans text-slate-800 antialiased">
     <main class="flex min-h-screen flex-col items-center justify-center px-4 py-10">
         <div class="mb-6 text-center">
-            <img src="{{ asset('images/miguel-altuna-logoa.svg') }}" alt="Miguel Altuna Lanbide Heziketa" class="mx-auto mb-4 h-16 w-auto">
+            <img src="{{ asset('images/miguel-altuna-logoa.svg') }}" alt="{{ __('public.school') }}" class="mx-auto mb-4 h-16 w-auto">
             <h1 class="text-2xl font-bold text-brand-800">Bisiten kudeaketa</h1>
         </div>
 

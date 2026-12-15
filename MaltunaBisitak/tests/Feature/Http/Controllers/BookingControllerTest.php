@@ -142,10 +142,13 @@ describe('store', function () {
             ->and($visit->other_type)->toBe('Robotika');
     });
 
-    it('emails the requester in their language and the active admins', function () {
+    it('emails the requester in their language and the staff who chose to be notified', function () {
         $admin = User::factory()->admin()->create();
+        $reception = User::factory()->harrera()->create(['notify_new_bookings' => true]);
         User::factory()->admin()->inactive()->create();
+        User::factory()->admin()->create(['notify_new_bookings' => false]);
         User::factory()->harrera()->create();
+        User::factory()->create(['notify_new_bookings' => true]);
 
         $this->post(route('bookings.store', ['locale' => 'en']), $this->payload);
 
@@ -153,7 +156,19 @@ describe('store', function () {
             && $mail->locale === 'en'
             && $mail->contactName === 'Ane');
         Mail::assertSent(NewBookingRequest::class, fn (NewBookingRequest $mail) => $mail->hasTo($admin->email)
-            && count($mail->to) === 1);
+            && $mail->hasTo($reception->email)
+            && count($mail->to) === 2);
+    });
+
+    it('saves the request without a staff notification when nobody chose to be notified', function () {
+        User::factory()->admin()->create(['notify_new_bookings' => false]);
+
+        $this->post(route('bookings.store', ['locale' => 'eu']), $this->payload)
+            ->assertRedirect(route('bookings.thanks', ['locale' => 'eu']));
+
+        expect(Visit::count())->toBe(1);
+        Mail::assertSent(BookingReceived::class);
+        Mail::assertNotSent(NewBookingRequest::class);
     });
 
     it('sends the staff notification to the configured address instead of the admins', function () {

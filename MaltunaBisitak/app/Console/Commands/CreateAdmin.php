@@ -40,6 +40,7 @@ class CreateAdmin extends Command
             'email' => $email,
             'password' => $password,
             'role' => Role::Admin,
+            'notify_new_bookings' => true,
         ]);
 
         $this->components->info("Administratzailea sortuta: {$email}");

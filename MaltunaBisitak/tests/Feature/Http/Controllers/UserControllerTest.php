@@ -82,6 +82,34 @@ describe('update', function () {
             ->and($user->password)->toBe($originalHash);
     });
 
+    it('turns the new booking emails on and off', function (string $value, bool $expected) {
+        $user = User::factory()->harrera()->create(['notify_new_bookings' => ! $expected]);
+
+        $this->actingAs($this->admin)
+            ->put(route('users.update', $user), [
+                'name' => $user->name,
+                'email' => $user->email,
+                'role' => 'harrera',
+                'password' => '',
+                'password_confirmation' => '',
+                'is_active' => '1',
+                'notify_new_bookings' => $value,
+            ])
+            ->assertRedirect(route('users.index'));
+
+        expect($user->refresh()->notify_new_bookings)->toBe($expected);
+    })->with([
+        'on' => ['1', true],
+        'off' => ['0', false],
+    ]);
+
+    it('shows the new booking emails option in the form', function () {
+        $this->actingAs($this->admin)
+            ->get(route('users.edit', $this->admin))
+            ->assertOk()
+            ->assertSee('name="notify_new_bookings"', false);
+    });
+
     it('prevents admins from demoting or deactivating themselves', function () {
         $this->actingAs($this->admin)
             ->put(route('users.update', $this->admin), [

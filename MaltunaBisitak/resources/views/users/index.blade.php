@@ -11,6 +11,7 @@
                     <th class="px-4 py-3 text-left">Posta elektronikoa</th>
                     <th class="px-4 py-3 text-left">Rola</th>
                     <th class="px-4 py-3 text-left">Egoera</th>
+                    <th class="px-4 py-3 text-left">Eskaeren emailak</th>
                     <th class="px-4 py-3 text-left"></th>
                 </tr>
             </thead>
@@ -25,6 +26,13 @@
                                 <x-badge color="green">Aktibo</x-badge>
                             @else
                                 <x-badge>Desaktibatuta</x-badge>
+                            @endif
+                        </td>
+                        <td class="px-4 py-3">
+                            @if ($user->is_active && $user->notify_new_bookings && $user->hasRole(App\Enums\Role::Admin, App\Enums\Role::Harrera))
+                                <x-badge color="green">Bai</x-badge>
+                            @else
+                                <x-badge>Ez</x-badge>
                             @endif
                         </td>
                         <td class="px-4 py-3 text-right">

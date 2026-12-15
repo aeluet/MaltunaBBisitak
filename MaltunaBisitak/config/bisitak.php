@@ -23,7 +23,8 @@ return [
     |--------------------------------------------------------------------------
     |
     | Web orri publikotik bisita eskaera bat jasotzean, helbide honetara
-    | bidaltzen da abisua. Hutsik badago, administratzaile aktibo guztiei.
+    | bidaltzen da abisua. Hutsik badago, abisuak jasotzea
+    | aukeratuta duten administratzaile eta harrerako kontu aktiboei.
     |
     */
 

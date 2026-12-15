@@ -25,6 +25,9 @@ it('tells the teacher in Basque who is coming and when', function () {
     $mail->assertSeeInHtml('Ane Zubiaurre');
     $mail->assertSeeInHtml('Itxaron sarrera nagusian.');
     $mail->assertSeeInHtml('Gehitu Google Calendar-era');
+    $mail->assertSeeInHtml('CIFP Miguel Altuna LHII');
+    $mail->assertDontSeeInHtml(config('app.name'));
+    $mail->assertDontSeeInText(config('app.name'));
 });
 
 it('links to a whole-day Google Calendar event for the visit', function () {

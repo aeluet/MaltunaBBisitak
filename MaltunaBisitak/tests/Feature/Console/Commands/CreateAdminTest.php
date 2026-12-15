@@ -14,5 +14,6 @@ it('creates an admin account with a hashed password', function () {
     $admin = User::where('email', 'ainhoa@example.com')->sole();
 
     expect($admin->role)->toBe(Role::Admin)
+        ->and($admin->notify_new_bookings)->toBeTrue()
         ->and(Hash::check('pasahitz-luzea', $admin->password))->toBeTrue();
 });
