@@ -2,7 +2,7 @@
 
 return [
 
-    'school' => 'Miguel Altuna',
+    'school' => 'CIFP Miguel Altuna LHII',
     'language' => 'Hizkuntza',
     'credits' => 'Aplikazio hau WAGeko ikasle eta irakasleen arteko elkarlanean garatu da.',
 
@@ -94,7 +94,7 @@ return [
         'school_message' => 'Ikastetxearen mezua',
         'request_again' => 'Eskatu beste egun bat',
         'regards' => 'Agur bero bat,',
-        'signature' => 'Miguel Altuna',
+        'signature' => 'CIFP Miguel Altuna LHII',
     ],
 
 ];

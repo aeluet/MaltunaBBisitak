@@ -2,7 +2,7 @@
 
 return [
 
-    'school' => 'Miguel Altuna',
+    'school' => 'CIFP Miguel Altuna LHII',
     'language' => 'Idioma',
     'credits' => 'Esta aplicación se ha desarrollado en colaboración entre alumnado y profesorado de DAW.',
 
@@ -94,7 +94,7 @@ return [
         'school_message' => 'Mensaje del centro',
         'request_again' => 'Solicitar otro día',
         'regards' => 'Un cordial saludo,',
-        'signature' => 'Miguel Altuna',
+        'signature' => 'CIFP Miguel Altuna LHII',
     ],
 
 ];

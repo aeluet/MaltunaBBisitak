@@ -2,7 +2,7 @@
 
 return [
 
-    'school' => 'Miguel Altuna',
+    'school' => 'CIFP Miguel Altuna LHII',
     'language' => 'Language',
     'credits' => 'This application was developed collaboratively by DAW (Web Application Development) students and teachers.',
 
@@ -94,7 +94,7 @@ return [
         'school_message' => 'Message from the school',
         'request_again' => 'Request another day',
         'regards' => 'Kind regards,',
-        'signature' => 'Miguel Altuna',
+        'signature' => 'CIFP Miguel Altuna LHII',
     ],
 
 ];
