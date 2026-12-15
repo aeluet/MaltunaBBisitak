@@ -2,7 +2,7 @@
 
 return [
 
-    'title' => '¡Bienvenidos a Miguel Altuna!',
+    'title' => '¡Bienvenidos a CIFP Miguel Altuna LHII!',
 
     'home' => [
         'meetings' => 'Reunión',

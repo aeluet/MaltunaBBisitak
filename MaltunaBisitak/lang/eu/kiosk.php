@@ -2,7 +2,7 @@
 
 return [
 
-    'title' => 'Ongi etorri Miguel Altunara!',
+    'title' => 'Ongi etorri CIFP Miguel Altuna LHIIra!',
 
     'home' => [
         'meetings' => 'Bilera',

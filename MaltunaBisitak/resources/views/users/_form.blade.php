@@ -5,6 +5,9 @@
     <div class="flex items-end pb-2">
         <x-form.checkbox name="is_active" label="Kontua aktibo" :checked="$user->is_active" />
     </div>
+    <div class="sm:col-span-2">
+        <x-form.checkbox name="notify_new_bookings" label="Jaso bisita eskaera berrien emailak (administratzaileek eta harrerakoek bakarrik)" :checked="$user->notify_new_bookings" />
+    </div>
     <x-form.input name="password" label="Pasahitza" type="password" autocomplete="new-password"
                   :required="! $user->exists"
                   :hint="$user->exists ? 'Hutsik utzi ez aldatzeko. Gutxienez 10 karaktere.' : 'Gutxienez 10 karaktere.'" />

@@ -1,6 +1,6 @@
 # MAltuna Bisitak
 
-Miguel Altuna ikastetxeko bisiten kudeaketa. Bisitariek web orritik eskatzen dute bisita (euskaraz, gaztelaniaz edo ingelesez), harrerak onartzen du, eta bisitariak pedestalean sartzen dira QR kodearekin; etiketa bere kabuz inprimatzen da. Harrerak une oro daki nor dagoen ikastetxean, eta hilabeteko txostenak Excel-era ateratzen dira.
+CIFP Miguel Altuna LHII ikastetxeko bisiten kudeaketa. Bisitariek web orritik eskatzen dute bisita (euskaraz, gaztelaniaz edo ingelesez), harrerak onartzen du, eta bisitariak pedestalean sartzen dira QR kodearekin; etiketa bere kabuz inprimatzen da. Harrerak une oro daki nor dagoen ikastetxean, eta hilabeteko txostenak Excel-era ateratzen dira.
 
 Itxura [maltuna.eus](https://maltuna.eus) webgunearen irudi korporatibora egokituta dago (logoa, koloreak eta *Instrument Sans* letra-mota). Aplikazio hau WAGeko ikasle eta irakasleen arteko elkarlanean garatu da.
 
@@ -221,10 +221,11 @@ Aholkuak garapenerako:
     MAIL_USERNAME=<erabiltzailea>
     MAIL_PASSWORD=<pasahitza>
     MAIL_FROM_ADDRESS=<bidaltzailearen helbidea>
+    MAIL_FROM_NAME="CIFP Miguel Altuna LHII"
 
     # Kudeaketa gunea eta pedestala ireki ditzaketen sareak (IP edo CIDR, komaz bereizita)
     BISITAK_INTERNAL_NETWORKS=<ikastetxeko IP publikoa>
-    # Eskaera berrien abisuak; hutsik bada, administratzaile aktibo guztiei
+    # Eskaera berrien abisuak; hutsik bada, erabiltzailearen fitxan aukeratuta duten administratzaile eta harrerakoei
     BISITAK_NOTIFICATION_EMAIL=<helbidea>
     # Izen-ematean erakusten den datu-babesaren esteka; hutsik bada, lehenetsitako dokumentua
     BISITAK_PRIVACY_URL=<helbidea>
@@ -298,7 +299,7 @@ cd MaltunaBisitak
 php artisan test
 ```
 
-222 test (Pest). Hauek estaltzen dituzte: eskaerak, onarpena eta emailak, pedestala eta etiketak (talde-bisita berria eta denen etiketak barne), sarrera eta irteera, kanpo langileak (dokumentuen onarpena eta telefono formatua), txostenak eta Excel-a, eta segurtasuna (rolak, sare-murrizketa, URL sinatuak eta formula-injekzioa).
+238 test (Pest). Hauek estaltzen dituzte: eskaerak, onarpena eta emailak, pedestala eta etiketak (talde-bisita berria eta denen etiketak barne), sarrera eta irteera, kanpo langileak (dokumentuen onarpena eta telefono formatua), txostenak eta Excel-a, eta segurtasuna (rolak, sare-murrizketa, URL sinatuak eta formula-injekzioa).
 
 ## Proiektuaren egitura
 

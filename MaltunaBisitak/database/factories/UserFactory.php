@@ -32,6 +32,7 @@ class UserFactory extends Factory
             'password' => static::$password ??= Hash::make('password'),
             'role' => Role::Irakaslea,
             'is_active' => true,
+            'notify_new_bookings' => false,
             'remember_token' => Str::random(10),
         ];
     }
@@ -40,6 +41,7 @@ class UserFactory extends Factory
     {
         return $this->state(fn (array $attributes) => [
             'role' => Role::Admin,
+            'notify_new_bookings' => true,
         ]);
     }
 

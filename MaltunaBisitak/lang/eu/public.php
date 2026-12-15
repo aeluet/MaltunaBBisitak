@@ -7,7 +7,7 @@ return [
     'credits' => 'Aplikazio hau WAGeko ikasle eta irakasleen arteko elkarlanean garatu da.',
 
     'title' => 'Eskatu bisita bat',
-    'intro' => 'Miguel Altuna ezagutu nahi duzu? Aukeratu eguna, esaguzu nor zareten eta bidali eskaera. Berrikusi ondoren, emailez jasoko duzu erantzuna.',
+    'intro' => 'CIFP Miguel Altuna LHII ezagutu nahi duzu? Aukeratu eguna, esaguzu nor zareten eta bidali eskaera. Berrikusi ondoren, emailez jasoko duzu erantzuna.',
     'required_hint' => 'Izartxoa (*) duten eremuak derrigorrezkoak dira.',
 
     'sections' => [
@@ -74,7 +74,7 @@ return [
         'received' => [
             'subject' => 'Bisita eskaera jaso dugu',
             'greeting' => 'Kaixo, :name!',
-            'intro' => 'Eskerrik asko Miguel Altuna bisitatzeko interesagatik. Hauek dira jaso ditugun datuak:',
+            'intro' => 'Eskerrik asko CIFP Miguel Altuna LHII bisitatzeko interesagatik. Hauek dira jaso ditugun datuak:',
             'next_steps' => 'Eskaera berrikusi ondoren, beste email bat bidaliko dizugu erantzunarekin.',
         ],
         'approved' => [

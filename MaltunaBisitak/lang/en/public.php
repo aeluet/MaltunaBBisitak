@@ -7,7 +7,7 @@ return [
     'credits' => 'This application was developed collaboratively by DAW (Web Application Development) students and teachers.',
 
     'title' => 'Request a visit',
-    'intro' => 'Would you like to visit Miguel Altuna? Choose a day, tell us who you are and send your request. Once we have reviewed it, we will reply by email.',
+    'intro' => 'Would you like to visit CIFP Miguel Altuna LHII? Choose a day, tell us who you are and send your request. Once we have reviewed it, we will reply by email.',
     'required_hint' => 'Fields marked with an asterisk (*) are required.',
 
     'sections' => [
@@ -74,7 +74,7 @@ return [
         'received' => [
             'subject' => 'We have received your visit request',
             'greeting' => 'Hello :name,',
-            'intro' => 'Thank you for your interest in visiting Miguel Altuna. These are the details we received:',
+            'intro' => 'Thank you for your interest in visiting CIFP Miguel Altuna LHII. These are the details we received:',
             'next_steps' => 'Once we have reviewed your request, we will send you another email with our reply.',
         ],
         'approved' => [
